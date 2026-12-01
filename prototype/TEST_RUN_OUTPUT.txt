@@ -1,0 +1,22 @@
+test_actual_gstin_difference_is_still_flagged_when_both_values_exist (test_server.EvidenceTests.test_actual_gstin_difference_is_still_flagged_when_both_values_exist) ... ok
+test_basic_auth_accepts_correct_password (test_server.EvidenceTests.test_basic_auth_accepts_correct_password) ... ok
+test_basic_auth_rejects_incorrect_password (test_server.EvidenceTests.test_basic_auth_rejects_incorrect_password) ... ok
+test_basic_auth_rejects_missing_header (test_server.EvidenceTests.test_basic_auth_rejects_missing_header) ... ok
+test_calculates_amount_differences (test_server.EvidenceTests.test_calculates_amount_differences) ... ok
+test_hosted_runtime_requires_gemini_key_and_access_password (test_server.EvidenceTests.test_hosted_runtime_requires_gemini_key_and_access_password) ... ok
+test_live_gemini_response_is_parsed_and_certainty_is_controlled (test_server.EvidenceTests.test_live_gemini_response_is_parsed_and_certainty_is_controlled) ... ok
+test_local_runtime_does_not_require_hosted_secrets (test_server.EvidenceTests.test_local_runtime_does_not_require_hosted_secrets) ... ok
+test_missing_gstin_value_is_not_reported_as_mismatch (test_server.EvidenceTests.test_missing_gstin_value_is_not_reported_as_mismatch) ... ok
+test_missing_gstr_record_is_marked (test_server.EvidenceTests.test_missing_gstr_record_is_marked) ... ok
+test_non_503_gemini_error_is_not_retried (test_server.EvidenceTests.test_non_503_gemini_error_is_not_retried) ... ok
+test_provider_error_includes_safe_diagnostics_without_key (test_server.EvidenceTests.test_provider_error_includes_safe_diagnostics_without_key) ... ok
+test_raw_gstin_is_not_sent_in_evidence (test_server.EvidenceTests.test_raw_gstin_is_not_sent_in_evidence) ... ok
+test_rejects_non_numeric_amount (test_server.EvidenceTests.test_rejects_non_numeric_amount) ... ok
+test_retries_transient_503_twice_then_returns_live_result (test_server.EvidenceTests.test_retries_transient_503_twice_then_returns_live_result) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.004s
+
+OK
+[RecoAssist] Gemini returned HTTP 503; retrying in 1.5s (attempt 2/3).
+[RecoAssist] Gemini returned HTTP 503; retrying in 3.0s (attempt 3/3).
